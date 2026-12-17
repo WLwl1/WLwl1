@@ -1,16 +1,28 @@
-<div align="center"> <a href="https://sunguoqi.com/"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=520&lines=Welcome!;祝您今天愉快!;Hi%2C+I'm+WLwl1+%F0%9F%91%8B" alt="Typing SVG" /> </a> <p> <img src="https://komarev.com/ghpvc/?username=WLwl1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> <img src="https://img.shields.io/github/followers/WLwl1?label=Followers&style=flat&color=2f81f7" alt="Followers" /> <img src="https://img.shields.io/badge/Focus-Code%20%2B%20Learning-brightgreen" alt="Focus" /> </p> </div>
-About Me
-🔭 正在探索有趣的项目、实用工具和工程化实践
-🌱 持续学习编程、开源协作和 AI 辅助开发
-🧩 喜欢把零散想法做成可以运行、可以分享的小作品
-📫 欢迎通过 GitHub 交流，一起学习、一起进步
-Tech Stack
-<div align="center"> <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nodejs,git,github,vscode,linux&perline=6" alt="Tech stack" /> </div>
-GitHub Stats
-<div align="center"> <img src="https://streak-stats.demolab.com?user=WLwl1&theme=tokyonight&hide_border=true" alt="GitHub streak" /> </div> <div align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WLwl1&theme=tokyonight" alt="GitHub stats summary" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WLwl1&theme=tokyonight" alt="Top languages" /> </div>
-Trophies
-<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=WLwl1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4&row=2" alt="GitHub trophies" /> </div>
-Activity
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=WLwl1&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" /> </div>
-Motto
-<div align="center"> <sub>慢慢来，比较快。把今天的一点点进步，交给明天继续发光。</sub> </div> <!-- **WLwl1/WLwl1** is a special repository because its README.md appears on your GitHub profile. You can keep customizing this profile with: - featured projects - contact links - blog posts - contribution snake animation - WakaTime / LeetCode / Codeforces cards -->
+<img src="./assets/tactile.svg" width="100%" alt="汪龙 · Long Wang / WLwl1 · 触觉感知与灵巧手操作">
+
+我是**汪龙**，西安电子科技大学计算机科学与技术专业大四学生，已获**中国科学院自动化研究所**直博推免录取，拟在多模态人工智能系统全国重点实验室研究**触觉感知与灵巧手操作**。
+
+我想让机器人学会通过指尖判断物体有没有拿稳。目前在寻找**具身智能算法实习**，欢迎通过 [GitHub Issues](https://github.com/WLwl1/WLwl1/issues) 交流。
+
+## TReX · 双臂交接与失抓恢复
+
+右手松开一半，物体又被向下拉了一次，灵巧手还能接稳吗？这是我在本科毕设里研究的问题。
+
+<img src="./assets/regrasp.gif" width="100%" alt="43 克物体在 MuJoCo 中连续两次受扰。左侧只能回握一次，橙色端下坠。右侧可以连续回握，物体保持平稳。">
+
+<p align="center"><sub>左 · 单次回握　｜　右 · 连续回握　｜　MuJoCo 慢放</sub></p>
+
+第二次下拉时，左图中橙色端下坠，右图中手指再次收拢。页首的两个波峰对应这次仿真施加的下拉力。
+
+我把四个指腹的接触力绘成触觉图，用 CNN 估计左手还要握紧多少。右手开始松开后，时序网络每 20 毫秒读取最近 8 帧触觉，判断是否需要重新抓紧。等左手承重稳定，右手再继续松开。
+
+**24 组独立双扰动仿真**中，两代连续回握网络均完成全部交接。新版的平均最大下坠从 3.33 mm 降至 **2.31 mm**，平均响应时间从 57.92 ms 缩短至 **45.00 ms**。
+
+[**阅读项目成果 PDF ↗**](./assets/trex-handover.pdf)　·　10 页，含触觉力图、失败案例与对照实验
+
+## 其他项目与笔记
+
+- [**Diffusion Model**](https://github.com/WLwl1/diffusion-model)　从公式推导到代码实现的扩散模型学习笔记。
+- [**Repo Agent**](https://github.com/WLwl1/Repo-agent)　结合代码结构与多路检索，追踪仓库中的调用关系和定位依据。
+
+**常用工具**　Python · C/C++ · PyTorch · NumPy · MuJoCo · Git
